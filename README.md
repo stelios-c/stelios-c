@@ -11,10 +11,7 @@
 - [Examples of blocked Wikipedia scraping](https://github.com/stelios-c/wikidata_experimental/blob/master/wiki_scrape_403.ipynb)
 - [Exploration of UK Net Zero Co-benefits dataset](https://github.com/stelios-c/datalab_viz_comp_2025)
 - Analysis of GPS disruptions:[Norway](https://github.com/stelios-c/GPS_analysis/blob/main/scandi_baltic/norway.ipynb), [Finland](https://github.com/stelios-c/GPS_analysis/blob/main/scandi_baltic/finland_disturbances.ipynb), [Mediterranean](https://github.com/stelios-c/GPS_analysis/blob/main/GPS_interference_analysis.md)
-- Signal Processing Playground:
-  - [Time series analysis of Google trends](https://github.com/stelios-c/sig_proc/blob/main/pydata_london2025/timeseries.ipynb) 
-  - [Frequency response of the moving average](https://github.com/stelios-c/sig_proc/blob/main/scipy_ma.ipynb)
-  - [Schemdraw diagrams](https://github.com/stelios-c/sig_proc/blob/main/schematic.ipynb)
+- Signal Processing Playground: [Time series analysis](https://github.com/stelios-c/sig_proc/blob/main/pydata_london2025/timeseries.ipynb), [Frequency response](https://github.com/stelios-c/sig_proc/blob/main/scipy_ma.ipynb), [Schemdraw](https://github.com/stelios-c/sig_proc/blob/main/schematic.ipynb)
 - [Exploration of Eurostat data](https://github.com/stelios-c/eurostat_eda)
 - [Entry for Kaggle Playground competition to predict used car prices](https://github.com/stelios-c/used_cars_regression_kaggle)
 - [Working with linux /usr/share/misc tabular data in pandas](https://github.com/stelios-c/utilities/blob/main/airports_file.ipynb)
